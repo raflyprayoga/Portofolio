@@ -12,7 +12,7 @@ export default function AboutSection() {
           id="about-portrait-anchor"
         >
           <Image
-            src="/rafly-home-portrait-latest.png"
+            src="/rafly.png"
             alt="Foto Rafly Prayoga"
             fill
             unoptimized

@@ -75,7 +75,7 @@ export default function PortraitTransition() {
   return (
     <div className="moving-portrait" ref={portraitRef}>
       <div className="portrait-entrance">
-        <Image src="/rafly-home-portrait-latest.png" alt="Foto Rafly Prayoga" fill unoptimized />
+        <Image src="/rafly.png" alt="Foto Rafly Prayoga" fill unoptimized />
       </div>
     </div>
   );
