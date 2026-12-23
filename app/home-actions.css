@@ -1,0 +1,26 @@
+.hero-intro .hero-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+}
+
+.hero-intro .hero-cv {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 3px;
+  padding: 10px 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+  box-shadow: 0 5px 16px #00000018;
+}
+
+.hero-intro .hero-cv small {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}

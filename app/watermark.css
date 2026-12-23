@@ -1,0 +1,44 @@
+.hero-layout .hero-watermark {
+  --watermark-top: 40%;
+  top: var(--watermark-top);
+  animation: none;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  transform: none;
+}
+
+.watermark-track {
+  display: flex;
+  width: max-content;
+}
+
+.watermark-track span {
+  flex: none;
+  padding-right: 0.65em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .watermark-track {
+    animation: watermark-slide 22s linear infinite;
+  }
+}
+
+@keyframes watermark-slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-layout .hero-watermark {
+  --watermark-top: 40%;
+  top: var(--watermark-top);
+  animation: none;
+    display: flex;
+    justify-content: center;
+  }
+
+  .watermark-track span + span {
+    display: none;
+  }
+}

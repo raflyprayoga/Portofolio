@@ -1,0 +1,123 @@
+#about .profile-label {
+  margin: 0 0 10px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+#about .section-title {
+  margin: 0 0 22px;
+  line-height: 1.1;
+}
+
+#about .about-description {
+  max-width: 720px;
+  display: grid;
+  gap: 14px;
+}
+
+#about .about-description p {
+  margin: 0;
+  color: color-mix(in srgb, var(--foreground) 88%, transparent);
+  font-size: clamp(15px, 1.05vw, 20px);
+  line-height: 1.7;
+  letter-spacing: 0.025em;
+}
+
+#about .about-description strong {
+  color: var(--foreground);
+  font-weight: 700;
+}
+
+#about .about-facts {
+  margin-top: 30px;
+  gap: 20px 28px;
+}
+
+#about .about-facts > div {
+  padding-top: 14px;
+}
+
+#about .about-facts dt {
+  font-size: 15px;
+}
+
+#about .about-facts dd {
+  color: color-mix(in srgb, var(--foreground) 85%, transparent);
+  line-height: 1.6;
+}
+
+@media (max-width: 560px) {
+  #about .about-facts {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 760px) {
+  #about .about-aside {
+    width: 100%;
+  }
+
+  #about .about-portrait-anchor {
+    justify-self: center;
+    margin-inline: auto;
+  }
+}
+
+#about .about-photo-card {
+  display: grid;
+  gap: 14px;
+  width: min(100%, 390px);
+  padding: clamp(14px, 1.5vw, 24px);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--surface) 78%, transparent);
+  box-shadow: 0 16px 42px #00000018;
+}
+
+#about .about-id-label {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+#about .about-photo-card .about-portrait-anchor {
+  width: 100%;
+  margin: 0;
+}
+
+#about .about-id-details {
+  display: grid;
+  gap: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-strong);
+}
+
+#about .about-id-details strong {
+  color: var(--foreground);
+  font-size: clamp(20px, 1.6vw, 28px);
+}
+
+#about .about-id-details span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+#about .about-content-card {
+  padding: clamp(20px, 2.8vw, 48px);
+  border: 1px solid var(--line-strong);
+  border-radius: 24px;
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  box-shadow: 0 16px 42px #00000012;
+}
+
+@media (max-width: 760px) {
+  #about .about-photo-card {
+    width: min(100%, 320px);
+    margin-inline: auto;
+  }
+}
