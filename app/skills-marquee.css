@@ -6,17 +6,12 @@
 
 .skill-marquee-lane {
   width: 100%;
-  border-block: 1px solid var(--line);
   background: color-mix(in srgb, var(--foreground) 3%, transparent);
 }
 
 .skill-marquee {
   overflow: hidden;
   padding-block: 9px;
-}
-
-.skill-marquee + .skill-marquee {
-  border-top: 1px solid var(--line);
 }
 
 .skill-marquee-track,

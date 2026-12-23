@@ -7,6 +7,11 @@ import "./profile.css";
 import "./glass.css";
 import "./skills.css";
 import "./skills-marquee.css";
+import "./projects.css";
+import "./achievements.css";
+import "./contact.css";
+import "./intro.css";
+import "./section-reveal.css";
 
 export const metadata: Metadata = {
   title: "Rafly — Portfolio",

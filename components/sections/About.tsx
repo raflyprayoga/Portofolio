@@ -1,11 +1,12 @@
 
 import Image from "next/image";
+import InteractivePhotoCard from "../InteractivePhotoCard";
 
 export default function AboutSection() {
   return (
     <section className="content-section section-wrap" id="about">
       <div className="about-aside">
-        <div className="about-photo-card">
+        <InteractivePhotoCard>
           <div className="about-id-label">PORTFOLIO ID</div>
         <div
           className="about-portrait-anchor"
@@ -22,7 +23,7 @@ export default function AboutSection() {
             <strong>Rafly Prayoga</strong>
             <span>Full Stack Developer</span>
           </div>
-        </div>
+        </InteractivePhotoCard>
       </div>
 
       <div className="section-content about-content-card">

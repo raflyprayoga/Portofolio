@@ -67,6 +67,57 @@
   }
 }
 
+#about .photo-card-scene {
+  width: min(100%, 390px);
+  perspective: 900px;
+}
+
+#about .photo-card-interactive {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.photo-card-interactive::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 50%), #ffffff38, transparent 55%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.photo-card-interactive.is-tilting {
+  transition: transform 0.12s ease-out, box-shadow 0.3s ease;
+  box-shadow: 0 24px 55px #00000030;
+}
+
+.photo-card-interactive.is-tilting::after {
+  opacity: 1;
+}
+
+@media (max-width: 760px) {
+  #about .photo-card-scene {
+    width: min(100%, 320px);
+    margin-inline: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #about .photo-card-interactive {
+    transform: none;
+    transition: none;
+  }
+
+  .photo-card-interactive::after {
+    display: none;
+  }
+}
+
 #about .about-photo-card {
   display: grid;
   gap: 14px;

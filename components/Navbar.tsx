@@ -31,7 +31,7 @@ export default function Navbar() {
     else window.scrollTo(0, 0);
 
     const updateNavigation = () => {
-      setIsScrolled(window.scrollY > 40);
+      setIsScrolled((scrolled) => window.scrollY > (scrolled ? 16 : 48));
       const marker = window.scrollY + window.innerHeight * 0.35;
       let currentSection = "home";
 
